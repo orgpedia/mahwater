@@ -3,7 +3,7 @@
 <!-- issues -->
 ## Issues
 
-Over 7,764 files (written by `docflow export`).
+Over 7,765 files (written by `docflow export`).
 
 | Step | Issue | Severity | Files | Share | Count |
 |---|---|---|--:|--:|--:|
