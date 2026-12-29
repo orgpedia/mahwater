@@ -3,7 +3,7 @@
 <!-- issues -->
 ## Issues
 
-Over 7,765 files (written by `docflow export`).
+Over 7,766 files (written by `docflow export`).
 
 | Step | Issue | Severity | Files | Share | Count |
 |---|---|---|--:|--:|--:|
@@ -17,11 +17,11 @@ Over 7,765 files (written by `docflow export`).
 | text_check | `core:text_suspect` | warning | 228 | 2.9% | 1,057 |
 | turned | `core:page_turned` | warning | 11 | 0.1% | 26 |
 | ink | `core:page_unread` | warning | 16 | 0.2% | 34 |
-| table_check | `core:cell_spill` | warning | 539 | 6.9% | 8,133 |
+| table_check | `core:cell_spill` | warning | 540 | 7.0% | 8,134 |
 | table_check | `core:table_total` | warning | 950 | 12.2% | 3,806 |
 | table_check | `core:table_column_empty` | info | 494 | 6.4% | 2,831 |
 | table_check | `core:table_rows_missing` | warning | 742 | 9.6% | 2,247 |
-| role_check | `core:section_inferred` | info | 2,140 | 27.6% | 2,470 |
+| role_check | `core:section_inferred` | info | 2,141 | 27.6% | 2,471 |
 | role_check | `core:role_missing` | warning | 1,402 | 18.1% | 2,303 |
 | role_check | `core:running_header` | warning | 441 | 5.7% | 1,544 |
 | role_check | `core:marker_sequence` | warning | 329 | 4.2% | 452 |
@@ -30,7 +30,7 @@ Over 7,765 files (written by `docflow export`).
 | role_check | `core:date_order` | warning | 50 | 0.6% | 50 |
 | role_check | `core:page_number` | warning | 19 | 0.2% | 30 |
 | block_check | `core:block_unfinished` | info | 3,429 | 44.2% | 14,362 |
-| block_check | `core:table_review` | info | 2,676 | 34.5% | 5,254 |
+| block_check | `core:table_review` | info | 2,677 | 34.5% | 5,256 |
 | block_check | `core:lines_run_together` | info | 173 | 2.2% | 210 |
 | main_text | `core:split_disagrees` | info | 1,438 | 18.5% | 1,438 |
 | personal | `core:personal_review` | warning | 15 | 0.2% | 15 |
